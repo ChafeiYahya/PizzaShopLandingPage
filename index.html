@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Boîte Italienne - Authentique Cuisine Italienne | Pizza & Pâtes</title>
+  <meta name="description" content="Découvrez La Boîte Italienne, votre restaurant italien authentique. Pizzas artisanales, pâtes fraîches et cuisine traditionnelle italienne. Commandez en ligne via Glovo.">
+  <meta name="keywords" content="pizza, restaurant italien, pâtes, cuisine italienne, livraison, Glovo, authentique, artisanal">
+  <meta name="author" content="La Boîte Italienne">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://laboiteitalienne.com/">
+  <meta property="og:title" content="La Boîte Italienne - Authentique Cuisine Italienne">
+  <meta property="og:description" content="Découvrez notre cuisine italienne authentique. Pizzas artisanales et pâtes fraîches livrées chez vous.">
+  <meta property="og:image" content="./assets/img/laboiteitalienne_logo_white.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://laboiteitalienne.com/">
+  <meta property="twitter:title" content="La Boîte Italienne - Authentique Cuisine Italienne">
+  <meta property="twitter:description" content="Découvrez notre cuisine italienne authentique. Pizzas artisanales et pâtes fraîches livrées chez vous.">
+  <meta property="twitter:image" content="./assets/img/laboiteitalienne_logo_white.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/Favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/Favicon.png">
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#dc3545">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="La Boîte Italienne">
+
+  <!-- Preconnect to external domains -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://unpkg.com">
+  <!-- Critical CSS - Bootstrap (optimized) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"></noscript>
+
+  <!-- Google Fonts (optimized) -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (defer non-critical) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css"></noscript>
+
+  <!-- AOS CSS (defer) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"></noscript>
+
+  <!-- Swiper CSS (defer) -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"></noscript>
+
+  <!-- Custom CSS (critical) -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "La Boîte Italienne",
+    "image": "./assets/img/laboiteitalienne_logo_white.png",
+    "description": "Restaurant italien authentique proposant des pizzas artisanales et des pâtes fraîches",
+    "servesCuisine": "Italian",
+    "telephone": "+212661352593",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "MA"
+    },
+    "openingHours": [
+      "Mo-Su 11:00-23:00"
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Menu Principal",
+      "description": "Pizzas, pâtes et spécialités italiennes"
+    },
+    "acceptsReservations": true,
+    "takeaway": true,
+    "delivery": true
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar fixed-top navbar-expand-lg">
+    <div class="container-fluid">
+      <div class="navbar-contact">
+        <i class="fas fa-phone"></i> +212 661352593
+      </div>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html#menu">Menu</a></li>
+        </ul>
+      </div>
+      <a class="navbar-brand mx-auto" href="index.html">
+        <img src="assets/img/laboiteitalienne_logo_white.png" alt="Logo">
+      </a>
+      <div class="collapse navbar-collapse" id="navbarNavRight">
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <a href="#" class="btn btn-outline-light order-online-btn">Commandez Glovo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="position-relative">
+    <div class="container" data-aos="fade-up">
+      <div class="row">
+        <div class="col-lg-12 text-center">
+          <h1 class="hero-text">D'une petite boîte naît une grande qualité !</h1>
+        </div>
+      </div>
+    </div>
+    <img src="assets/img/demoPizza.webp" class="hero-pizza-img" alt="Pizza italienne artisanale - La Boîte Italienne" loading="lazy" width="1200" height="1200">
+  </section>
+
+  <!-- Menu Icons Section -->
+  <section id="menu-icons" class="py-5 text-center">
+    <div class="container" data-aos="fade-up">
+      <div class="section-title">
+        <h2>LE VRAI GOÛT DE L'ITALIE</h2>
+      </div>
+      <div class="row">
+        <div class="col item">
+          <i class="fas fa-pizza-slice"></i>
+          <p>PIZZA</p>
+        </div>
+        <div class="col item">
+          <i class="fas fa-seedling"></i>
+          <p>SALADE</p>
+        </div>
+        <div class="col item">
+          <i class="fas fa-cocktail"></i>
+          <p>BOISSONS</p>
+        </div>
+        <div class="col item">
+          <i class="fas fa-bowl-food"></i>
+          <p>PASTA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-5">
+    <div class="container" data-aos="fade-up">
+      <div class="section-title">
+        <h2>Notre Menu</h2>
+      </div>
+    </div>
+    <div class="video-container">
+        <video autoplay muted loop playsinline id="menu-video">
+          <source src="./assets/vid/Vid_MenuLaboiteItalienne1.mp4" type="video/mp4">
+        </video>
+    </div>
+  </section>
+
+  <!-- Delicious Section -->
+  <section id="delicious" class="py-5 position-relative overflow-hidden">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Animated Left Element -->
+        <div class="col-lg-6">
+          <div class="delicious-animation-container">
+            <div class="delicious-text-bg">DÉLICIEUX</div>
+            <div class="pizza-plate">
+              <img src="assets/img/pizzafilled.png" alt="Pizza délicieuse aux ingrédients frais - Spécialité La Boîte Italienne" class="delicious-pizza-img" loading="lazy" width="600" height="600">
+            </div>
+            <div class="decorative-elements">
+              <div class="tomato-element"></div>
+              <div class="basil-element"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Text Content -->
+        <div class="col-lg-6">
+          <div class="delicious-content">
+            <div class="section-subtitle">MEILLEURE CUISINE ITALIENNE POUR VOTRE FAMILLE</div>
+            <h2 class="delicious-title">L'INCROYABLE PARLOIR À PÂTES ET PIZZAS.</h2>
+            <p class="delicious-description">
+              Tout sur la qualité à laquelle vous pouvez faire confiance. En tant que l'une des marques de pizza originales et fondatrices et la 3ème plus grande chaîne de pizza, notre seule mission est de faire les plus fraîches, les plus savoureuses.
+            </p>
+            <div class="delicious-actions">
+              <button class="btn-about-restaurant">À PROPOS DU RESTAURANT</button>
+              <div class="contact-info">
+                <i class="fas fa-phone"></i>
+                <span>1 800 222 000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!-- Services Section -->
+  <section id="services" class="py-5">
+    <div class="container" data-aos="fade-up">
+      <div class="row text-center">
+        <div class="col-md-4 parallax-hover" data-aos="zoom-in" data-aos-delay="100">
+          <h3>Ingrédients de qualité</h3>
+          <p>Uniquement les ingrédients les plus frais et les plus fins.</p>
+        </div>
+        <div class="col-md-4 parallax-hover" data-aos="zoom-in" data-aos-delay="200">
+          <h3>Livraison Glovo</h3>
+          <p>Chaud et frais à votre porte en quelques minutes.</p>
+        </div>
+        <div class="col-md-4 parallax-hover" data-aos="zoom-in" data-aos-delay="300">
+          <h3>Goût Excellent</h3>
+          <p>Un goût que vous n'oublierez jamais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container" data-aos="fade-up">
+      <div class="section-title">
+        <h2>À propos de nous</h2>
+      </div>
+      <p>Nous croyons fermement à l'idée que la qualité ne devrait pas être un luxe, mais une norme à laquelle nos clients peuvent s'attendre à chaque visite. Que ce soit pour déguster une délicieuse pizza, savourer des pâtes fraîches ou succomber à nos desserts artisanaux, nous sommes déterminés à vous offrir une expérience culinaire italienne inoubliable.</p>
+      <p>Venez partager notre passion, découvrez l'authenticité de l'Italie dans chaque plat, et laissez-nous vous transporter dans un coin chaleureux de l'Italie, ici à Sidi Maarouf. Nous sommes impatients de vous accueillir et de vous faire vivre une expérience italienne mémorable.</p>
+    </div>
+  </section>
+
+  <!-- Instagram Feed Section -->
+  <section id="instagram" class="py-5 bg-light">
+    <div class="container" data-aos="fade-up">
+      <div class="section-title text-center mb-5">
+        <h2>Suivez-nous sur Instagram</h2>
+        <p class="lead">Découvrez nos dernières créations et l'ambiance de notre restaurant</p>
+        <div class="instagram-handle">
+          <a href="https://instagram.com/laboiteitalienne" target="_blank" rel="noopener" class="instagram-link">
+            <i class="fab fa-instagram"></i>
+            @laboiteitalienne
+          </a>
+        </div>
+      </div>
+
+      <div class="instagram-feed-container">
+        <div class="row g-2" id="instagram-grid">
+          <!-- Instagram Post 1 -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="instagram-post" data-aos="zoom-in" data-aos-delay="100">
+              <div class="instagram-image">
+                <img src="assets/img/demoPizza.webp" alt="Pizza Margherita fraîche" loading="lazy">
+                <div class="instagram-overlay">
+                  <div class="instagram-stats">
+                    <span><i class="fas fa-heart"></i> 245</span>
+                    <span><i class="fas fa-comment"></i> 12</span>
+                  </div>
+                  <div class="instagram-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instagram Post 2 -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="instagram-post" data-aos="zoom-in" data-aos-delay="200">
+              <div class="instagram-image">
+                <img src="assets/img/pizzafilled.png" alt="Pizza aux ingrédients frais" loading="lazy">
+                <div class="instagram-overlay">
+                  <div class="instagram-stats">
+                    <span><i class="fas fa-heart"></i> 189</span>
+                    <span><i class="fas fa-comment"></i> 8</span>
+                  </div>
+                  <div class="instagram-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instagram Post 3 -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="instagram-post" data-aos="zoom-in" data-aos-delay="300">
+              <div class="instagram-image">
+                <img src="assets/img/demoPizza.webp" alt="Pâtes fraîches maison" loading="lazy">
+                <div class="instagram-overlay">
+                  <div class="instagram-stats">
+                    <span><i class="fas fa-heart"></i> 156</span>
+                    <span><i class="fas fa-comment"></i> 15</span>
+                  </div>
+                  <div class="instagram-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instagram Post 4 -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="instagram-post" data-aos="zoom-in" data-aos-delay="400">
+              <div class="instagram-image">
+                <img src="assets/img/pizzafilled.png" alt="Ambiance restaurant" loading="lazy">
+                <div class="instagram-overlay">
+                  <div class="instagram-stats">
+                    <span><i class="fas fa-heart"></i> 203</span>
+                    <span><i class="fas fa-comment"></i> 9</span>
+                  </div>
+                  <div class="instagram-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instagram Post 5 -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="instagram-post" data-aos="zoom-in" data-aos-delay="500">
+              <div class="instagram-image">
+                <img src="assets/img/demoPizza.webp" alt="Dessert italien" loading="lazy">
+                <div class="instagram-overlay">
+                  <div class="instagram-stats">
+                    <span><i class="fas fa-heart"></i> 178</span>
+                    <span><i class="fas fa-comment"></i> 6</span>
+                  </div>
+                  <div class="instagram-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instagram Post 6 -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="instagram-post" data-aos="zoom-in" data-aos-delay="600">
+              <div class="instagram-image">
+                <img src="assets/img/pizzafilled.png" alt="Chef en action" loading="lazy">
+                <div class="instagram-overlay">
+                  <div class="instagram-stats">
+                    <span><i class="fas fa-heart"></i> 267</span>
+                    <span><i class="fas fa-comment"></i> 18</span>
+                  </div>
+                  <div class="instagram-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="https://instagram.com/laboiteitalienne" target="_blank" rel="noopener" class="btn btn-instagram">
+            <i class="fab fa-instagram"></i>
+            Voir plus sur Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container text-center">
+      <p>&copy; 2025 La Boite Italienne. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (defer) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+  <!-- AOS JS (defer) -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+  <!-- Isotope JS (defer) -->
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js" defer></script>
+  <!-- Swiper JS (defer) -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js" defer></script>
+  <!-- Custom JS (defer) -->
+  <script src="js/main.js" defer></script>
+
+  <!-- Service Worker Registration -->
+  <script>
+    // Register service worker for caching and offline support
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then((registration) => {
+            console.log('SW registered: ', registration);
+          })
+          .catch((registrationError) => {
+            console.log('SW registration failed: ', registrationError);
+          });
+      });
+    }
+
+    // Performance monitoring
+    window.addEventListener('load', () => {
+      // Measure page load performance
+      if ('performance' in window) {
+        const perfData = performance.getEntriesByType('navigation')[0];
+        console.log('Page Load Time:', perfData.loadEventEnd - perfData.fetchStart, 'ms');
+
+        // Core Web Vitals monitoring
+        if ('PerformanceObserver' in window) {
+          // Largest Contentful Paint
+          new PerformanceObserver((entryList) => {
+            const entries = entryList.getEntries();
+            const lastEntry = entries[entries.length - 1];
+            console.log('LCP:', lastEntry.startTime);
+          }).observe({ entryTypes: ['largest-contentful-paint'] });
+
+          // First Input Delay
+          new PerformanceObserver((entryList) => {
+            const entries = entryList.getEntries();
+            entries.forEach((entry) => {
+              console.log('FID:', entry.processingStart - entry.startTime);
+            });
+          }).observe({ entryTypes: ['first-input'] });
+
+          // Cumulative Layout Shift
+          new PerformanceObserver((entryList) => {
+            let clsValue = 0;
+            const entries = entryList.getEntries();
+            entries.forEach((entry) => {
+              if (!entry.hadRecentInput) {
+                clsValue += entry.value;
+              }
+            });
+            console.log('CLS:', clsValue);
+          }).observe({ entryTypes: ['layout-shift'] });
+        }
+      }
+    });
+  </script>
+</body>
+</html>

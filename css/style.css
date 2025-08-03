@@ -1,0 +1,982 @@
+/* Custom Styles for Pizza Parlor - Optimized */
+
+/*--------------------------------------------------------------
+# Performance Optimizations
+--------------------------------------------------------------*/
+/* Critical CSS - Above the fold content */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*--------------------------------------------------------------
+# Custom Fonts - Optimized Loading
+--------------------------------------------------------------*/
+@font-face {
+  font-family: 'Zummerough-Bold';
+  src: url('../assets/fonts/Zuume-Rough-Bold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrandir';
+  src: url('../assets/fonts/Agrandir.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*--------------------------------------------------------------
+# General
+--------------------------------------------------------------*/
+body {
+  font-family: "Agrandir", "Open Sans", sans-serif;
+  color: #444444;
+}
+
+/* Increased section spacing */
+section.py-5 {
+  padding-top: 6rem !important;
+  padding-bottom: 6rem !important;
+}
+
+a {
+  color: #009446;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #009446;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Zummerough-Bold", "Raleway", sans-serif;
+}
+
+/*--------------------------------------------------------------
+# Header
+--------------------------------------------------------------*/
+.navbar {
+  transition: background-color 0.3s;
+  padding: 1rem;
+  background-color: #a73a29;
+}
+
+.navbar.scrolled {
+  background-color: #8b0000; /* Dark Red */
+}
+
+.navbar-contact {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.navbar-contact i {
+  margin-right: 8px;
+}
+
+.navbar-brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navbar-brand img {
+  height: 120px; /* Further increased logo size */
+
+}
+
+.navbar-nav {
+  align-items: center;
+}
+
+.nav-link {
+  color: #fff;
+  margin: 0 120px; /* Further increased spacing */
+  transition: color 0.3s;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #009446;
+}
+
+.order-online-btn {
+  border-radius: 20px;
+  padding: 8px 20px;
+  background-color: #3e100c;
+  border-color: #3e100c;
+}
+
+#navbarNav {
+    justify-content: flex-end;
+    flex-grow: 1;
+}
+
+#navbarNavRight {
+    justify-content: flex-start;
+    flex-grow: 1;
+}
+
+.navbar-collapse {
+    flex-basis: auto;
+}
+
+/*--------------------------------------------------------------
+# Hero Section
+--------------------------------------------------------------*/
+#hero {
+  width: 100%;
+  height: 100vh;
+  background: url("./assets/img/hero_bg.webp") no-repeat center center;
+  background-size: cover;
+  position: relative;
+  color: #a72116;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;  /* to make sure the curve stays within bounds */
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+#hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text {
+  font-family: "Zummerough-Bold", "Raleway", sans-serif;
+  font-size: 8rem;
+  font-weight: 900;
+  color: #fff;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-pizza-img {
+  position: absolute;
+  bottom: -450px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1200px;
+  animation: rotatePizza 20s linear infinite;
+  z-index: 1;
+}
+
+@keyframes rotatePizza {
+  from {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  to {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
+
+/* Performance optimization for animations */
+.hero-pizza-img {
+  will-change: transform;
+}
+
+
+/*--------------------------------------------------------------
+# Menu Icons Section
+--------------------------------------------------------------*/
+#menu-icons {
+  background-color: #fff;
+}
+
+#menu-icons .item i {
+  font-size: 3rem;
+  color: #a73a29;
+  margin-bottom: 1rem;
+}
+
+#menu-icons .item p {
+  font-weight: 600;
+  color: #333;
+}
+
+/*--------------------------------------------------------------
+# Sections General
+--------------------------------------------------------------*/
+section {
+  padding: 60px 0;
+  overflow: hidden;
+}
+
+.section-title {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  position: relative;
+  color: #222222;
+}
+
+.section-title h2::after {
+  content: '';
+  position: absolute;
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #009446;
+  bottom: 0;
+  left: calc(50% - 25px);
+}
+
+.section-title p {
+  margin-bottom: 0;
+}
+
+/*--------------------------------------------------------------
+# Menu Video Section
+--------------------------------------------------------------*/
+.video-container {
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  position: relative;
+
+}
+
+#menu-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  aspect-ratio: 16 / 9;
+  
+}
+
+/*--------------------------------------------------------------
+# Delicious Section
+--------------------------------------------------------------*/
+#delicious {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 5rem 0;
+}
+
+#delicious .row {
+  align-items: center;
+}
+
+.delicious-animation-container {
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform 1s ease-out, opacity 1s ease-out;
+}
+
+.delicious-text-bg {
+  position: absolute;
+  top: 35%; /* Moved up from 50% */
+  left: -200px;
+  transform: translateY(-50%) rotate(-90deg);
+  font-family: "Zummerough-Bold", "Raleway", sans-serif;
+  font-size: 9rem;
+  font-weight: 900;
+  color: #ffd700;
+  text-transform: uppercase;
+  z-index: 1;
+  opacity: 0.8;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.pizza-plate {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delicious-pizza-img {
+  width: 600px;
+  height: 600px;
+  object-fit: contain;
+}
+
+
+
+.decorative-elements {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tomato-element {
+  position: absolute;
+  top: 20px;
+  right: 50px;
+  width: 30px;
+  height: 30px;
+  background: #ff6b6b;
+  border-radius: 50%;
+  animation: float 3s ease-in-out infinite;
+}
+
+.basil-element {
+  position: absolute;
+  bottom: 50px;
+  left: 30px;
+  width: 25px;
+  height: 25px;
+  background: #51cf66;
+  border-radius: 50% 0;
+  animation: float 3s ease-in-out infinite reverse;
+}
+
+.delicious-content {
+  padding-left: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 600px;
+}
+
+.section-subtitle {
+  color: #dc3545;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  margin-top: -1rem;
+}
+
+.delicious-title {
+  font-family: "Zummerough-Bold", "Raleway", sans-serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #2c3e50;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.delicious-description {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.delicious-actions {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.btn-about-restaurant {
+  background: #2c3e50;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-about-restaurant:hover {
+  background: #34495e;
+  transform: translateY(-2px);
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #dc3545;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.contact-info i {
+  font-size: 1.2rem;
+}
+
+@keyframes slowRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Performance optimizations for animated elements */
+.delicious-animation-container {
+  will-change: transform, opacity;
+}
+
+.delicious-animation-container.animate-in {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.tomato-element,
+.basil-element {
+  will-change: transform;
+}
+
+/*--------------------------------------------------------------
+# About
+--------------------------------------------------------------*/
+#about p {
+  text-align: center;
+}
+
+/*--------------------------------------------------------------
+# Services
+--------------------------------------------------------------*/
+.services .icon-box {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.services .icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.5s;
+  border: 1px solid #009446;
+}
+
+.services .icon i {
+  color: #009446;
+  font-size: 36px;
+  line-height: 0;
+}
+
+.services .icon-box:hover .icon {
+  background: #009446;
+}
+
+.services .icon-box:hover .icon i {
+  color: #fff;
+}
+
+.services .title {
+  font-weight: 700;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.services .title a {
+  color: #444;
+}
+
+.services .description {
+  line-height: 24px;
+  font-size: 14px;
+}
+
+/*--------------------------------------------------------------
+# About
+--------------------------------------------------------------*/
+.about .content h3 {
+  font-weight: 600;
+  font-size: 26px;
+}
+
+.about .content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about .content ul li {
+  padding-left: 28px;
+  position: relative;
+}
+
+.about .content ul li+li {
+  margin-top: 10px;
+}
+
+.about .content ul i {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 20px;
+  color: #009446;
+  line-height: 1;
+}
+
+.about .content p:last-child {
+  margin-bottom: 0;
+}
+
+.about .content .btn-learn-more {
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 50px;
+  transition: 0.3s;
+  line-height: 1;
+  color: #009446;
+  -webkit-animation-delay: 0.8s;
+  animation-delay: 0.8s;
+  margin-top: 6px;
+  border: 2px solid #009446;
+}
+
+.about .content .btn-learn-more:hover {
+  background: #009446;
+  color: #fff;
+  text-decoration: none;
+}
+
+/*--------------------------------------------------------------
+# Instagram Feed Section
+--------------------------------------------------------------*/
+#instagram {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.instagram-handle {
+  margin-bottom: 2rem;
+}
+
+.instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #E4405F;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  background: rgba(228, 64, 95, 0.1);
+}
+
+.instagram-link:hover {
+  color: #fff;
+  background: linear-gradient(45deg, #E4405F, #F56040, #FFDC80);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(228, 64, 95, 0.3);
+}
+
+.instagram-link i {
+  font-size: 1.4rem;
+}
+
+.instagram-feed-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.instagram-post {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.instagram-post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.instagram-image {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.instagram-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.instagram-post:hover .instagram-image img {
+  transform: scale(1.1);
+}
+
+.instagram-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(228, 64, 95, 0.8), rgba(245, 96, 64, 0.8));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.instagram-post:hover .instagram-overlay {
+  opacity: 1;
+}
+
+.instagram-stats {
+  display: flex;
+  gap: 1rem;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.instagram-stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.instagram-icon {
+  color: white;
+  font-size: 2rem;
+}
+
+.btn-instagram {
+  background: linear-gradient(45deg, #E4405F, #F56040);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(228, 64, 95, 0.3);
+}
+
+.btn-instagram:hover {
+  background: linear-gradient(45deg, #d63384, #E4405F);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(228, 64, 95, 0.4);
+  color: white;
+}
+
+.btn-instagram i {
+  font-size: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .instagram-image {
+    height: 150px;
+  }
+
+  .instagram-overlay {
+    padding: 0.5rem;
+  }
+
+  .instagram-stats {
+    font-size: 0.8rem;
+  }
+
+  .instagram-icon {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .instagram-image {
+    height: 120px;
+  }
+
+  #instagram-grid .col-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+/*--------------------------------------------------------------
+# Contact
+--------------------------------------------------------------*/
+.contact .info {
+  border-top: 3px solid #009446;
+  border-bottom: 3px solid #009446;
+  padding: 30px;
+  background: #f9f9f9;
+  width: 100%;
+  box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.1);
+}
+
+.contact .info i {
+  font-size: 20px;
+  color: #009446;
+  float: left;
+  width: 44px;
+  height: 44px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+  border: 2px dotted #009446;
+}
+
+.contact .info h4 {
+  padding: 0 0 0 60px;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #222222;
+}
+
+.contact .info p {
+  padding: 0 0 10px 60px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555555;
+}
+
+.contact .info .email p {
+  padding-top: 5px;
+}
+
+.contact .info .social-links {
+  padding-left: 60px;
+}
+
+.contact .info .social-links a {
+  font-size: 18px;
+  display: inline-block;
+  background: #333;
+  color: #fff;
+  line-height: 1;
+  padding: 8px 0;
+  border-radius: 50%;
+  text-align: center;
+  width: 36px;
+  height: 36px;
+  transition: 0.3s;
+  margin-right: 10px;
+}
+
+.contact .info .social-links a:hover {
+  background: #009446;
+  color: #fff;
+}
+
+.contact .php-email-form {
+  width: 100%;
+  border-top: 3px solid #009446;
+  border-bottom: 3px solid #009446;
+  padding: 30px;
+  background: #f9f9f9;
+  box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.12);
+}
+
+.contact .php-email-form .form-group {
+  padding-bottom: 8px;
+}
+
+.contact .php-email-form .validate {
+  display: none;
+  color: red;
+  margin: 0 0 15px 0;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.contact .php-email-form .error-message {
+  display: none;
+  color: #fff;
+  background: #ed3c0d;
+  text-align: left;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.contact .php-email-form .error-message br+br {
+  margin-top: 25px;
+}
+
+.contact .php-email-form .sent-message {
+  display: none;
+  color: #fff;
+  background: #18d26e;
+  text-align: center;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.contact .php-email-form .loading {
+  display: none;
+  background: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+.contact .php-email-form .loading:before {
+  content: "";
+  display: inline-block;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  margin: 0 10px -6px 0;
+  border: 3px solid #18d26e;
+  border-top-color: #eee;
+  -webkit-animation: animate-loading 1s linear infinite;
+  animation: animate-loading 1s linear infinite;
+}
+
+.contact .php-email-form input,
+.contact .php-email-form textarea {
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.contact .php-email-form input:focus,
+.contact .php-email-form textarea:focus {
+  border-color: #009446;
+}
+
+.contact .php-email-form input {
+  height: 44px;
+}
+
+.contact .php-email-form textarea {
+  padding: 10px 12px;
+}
+
+.contact .php-email-form button[type="submit"] {
+  background: #009446;
+  border: 0;
+  padding: 10px 24px;
+  color: #fff;
+  transition: 0.4s;
+  border-radius: 50px;
+}
+
+.contact .php-email-form button[type="submit"]:hover {
+  background: #009446;
+}
+
+@-webkit-keyframes animate-loading {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes animate-loading {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+#footer {
+  background: #111111;
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  padding: 30px 0;
+}
+
+#footer h3 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #009446;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  padding: 0;
+  margin: 0 0 15px 0;
+}
+
+#footer p {
+  font-size: 15;
+  font-style: italic;
+  padding: 0;
+  margin: 0 0 40px 0;
+}
+
+#footer .social-links {
+  margin: 0 0 40px 0;
+}
+
+#footer .social-links a {
+  font-size: 18px;
+  display: inline-block;
+  background: #292929;
+  color: #fff;
+  line-height: 1;
+  padding: 8px 0;
+  margin-right: 4px;
+  border-radius: 50%;
+  text-align: center;
+  width: 36px;
+  height: 36px;
+  transition: 0.3s;
+}
+
+#footer .social-links a:hover {
+  background: #009446;
+  color: #fff;
+  text-decoration: none;
+}
+
+#footer .copyright {
+  margin: 0 0 5px 0;
+}
+
+#footer .credits {
+  font-size: 13px;
+}
